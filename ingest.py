@@ -139,6 +139,7 @@ def sync_index(col, embeddings, docs_dir: Optional[Path] = None, log: Callable[[
 
 
     return report
+   
 
 
 
